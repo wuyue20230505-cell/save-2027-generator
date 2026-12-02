@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free 2027 Custom Savings Challenge Generator | Calm Minimalist Printable</title>
+  <meta name="description" content="Create your own custom Save $2,027 in 2027 (or any goal amount!) minimalist coloring savings challenge chart in 10 seconds. Free, instant print or save as PDF." />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --card: #ffffff;
+      --pine: #2f5241;
+      --sage: #869b8b;
+      --sage-lt: #ecf1ed;
+      --terra: #c37d65;
+      --terra-lt: #f9eeea;
+      --gold: #c9a25b;
+      --gold-lt: #fbf6ea;
+      --ink: #2a2a2a;
+      --muted: #7a756f;
+      --line: #dad5cd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 18px 64px; }
+    .hero { text-align: center; margin-bottom: 24px; }
+    .badge {
+      display: inline-block; background: var(--pine); color: #fff;
+      font-size: 12px; font-weight: 700; letter-spacing: 1px;
+      padding: 5px 14px; border-radius: 999px; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 38px); color: var(--pine); }
+    .sub { color: var(--muted); font-size: 15px; margin: 0; }
+    .controls {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      padding: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px; margin-bottom: 22px; box-shadow: 0 4px 16px rgba(42,42,42,0.04);
+    }
+    label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+    input, select {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--line);
+      border-radius: 10px; font-size: 15px; background: var(--bg); color: var(--ink);
+    }
+    .btn-row {
+      display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 22px;
+    }
+    button {
+      cursor: pointer; border: none; border-radius: 10px; padding: 11px 20px;
+      font-size: 14px; font-weight: 700; transition: transform .12s ease;
+    }
+    button:active { transform: scale(0.98); }
+    .btn-primary { background: var(--pine); color: #fff; }
+    .btn-accent { background: var(--terra); color: #fff; }
+    .btn-ghost { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+
+    /* Printable Sheet */
+    .sheet {
+      background: var(--card); border: 2px solid var(--gold); border-radius: 16px;
+      padding: 28px; box-shadow: 0 10px 30px rgba(42,42,42,0.06);
+    }
+    .sheet-head {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      border-bottom: 2px solid var(--line); padding-bottom: 12px; margin-bottom: 18px; gap: 12px; flex-wrap: wrap;
+    }
+    .sheet-title { margin: 0; font-size: 24px; color: var(--pine); }
+    .sheet-meta { font-size: 13px; color: var(--muted); }
+    .grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px;
+    }
+    .tile {
+      border: 1.5px solid var(--sage); border-radius: 10px; padding: 14px 6px;
+      text-align: center; font-weight: 700; font-size: 17px; color: var(--pine);
+      background: #fff; cursor: pointer; user-select: none; transition: all .15s ease;
+    }
+    .tile.done { background: var(--sage-lt); text-decoration: line-through; color: var(--muted); }
+    .tile.finale { background: var(--gold-lt); border-color: var(--gold); color: var(--terra); }
+    .sheet-footer {
+      margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      font-size: 13px; color: var(--muted);
+    }
+
+    /* Soft Conversion Ecosystem Banner */
+    .upsell {
+      margin-top: 28px; background: var(--card); border: 1.5px solid var(--pine);
+      border-radius: 16px; padding: 22px; display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;
+    }
+    .up-card {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .up-tag { font-size: 11px; font-weight: 700; color: var(--terra); letter-spacing: .5px; }
+    .up-card h3 { margin: 6px 0; font-size: 16px; color: var(--pine); }
+    .up-card p { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+    .up-link {
+      display: inline-block; text-align: center; text-decoration: none;
+      background: var(--pine); color: #fff; font-weight: 700; font-size: 13px;
+      padding: 9px 14px; border-radius: 8px;
+    }
+    .up-link.terra { background: var(--terra); }
+
+    @media print {
+      body { background: #fff; }
+      .hero, .controls, .btn-row, .upsell { display: none !important; }
+      .wrap { padding: 0; max-width: 100%; }
+      .sheet { box-shadow: none; border-radius: 0; border: 1.5px solid #999; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge">FREE 2027 INTERACTIVE PRINTABLE TOOL</div>
+      <h1>Custom 2027 Savings Challenge Generator</h1>
+      <p class="sub">Pick any goal ($2,027, $227, $5,000, or custom). Exact math every time — color online or print as PDF in 1 click.</p>
+    </div>
+
+    <div class="controls">
+      <div>
+        <label for="goalInput">Target Amount</label>
+        <input id="goalInput" type="number" min="20" max="1000000" value="2027" />
+      </div>
+      <div>
+        <label for="currencySelect">Currency</label>
+        <select id="currencySelect">
+          <option value="$" selected>$ USD / CAD / AUD</option>
+          <option value="£">£ GBP</option>
+          <option value="€">€ EUR</option>
+          <option value="¥">¥ CNY / JPY</option>
+        </select>
+      </div>
+      <div>
+        <label for="boxesSelect">Number of Coloring Boxes</label>
+        <select id="boxesSelect">
+          <option value="25">25 Boxes (Sprint)</option>
+          <option value="30">30 Boxes (Gentle Mini)</option>
+          <option value="50" selected>50 Boxes (Classic 2027)</option>
+          <option value="100">100 Boxes (Envelope Style)</option>
+        </select>
+      </div>
+      <div>
+        <label for="titleInput">My Saving Purpose</label>
+        <input id="titleInput" type="text" value="2027 Emergency & Dream Fund" maxlength="48" />
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn-primary" onclick="generateGrid()">Regenerate Exact Tiles</button>
+      <button class="btn-ghost" onclick="applyPreset(2027, 50, 'Save $2,027 in 2027')">Preset: $2,027</button>
+      <button class="btn-ghost" onclick="applyPreset(227, 30, 'Low-Stress $227 Mini')">Preset: $227 ADHD Mini</button>
+      <button class="btn-accent" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <div class="sheet" id="printableSheet">
+      <div class="sheet-head">
+        <div>
+          <h2 class="sheet-title" id="sheetTitle">Save $2,027 in 2027 — Coloring Tracker</h2>
+          <div class="sheet-meta" id="sheetSub">Click any box to test-color it, or press Print / Save as PDF. Every box sums to EXACTLY your goal.</div>
+        </div>
+        <div class="sheet-meta"><strong>Saved so far:</strong> <span id="savedSoFar">$0</span></div>
+      </div>
+      <div class="grid" id="tileGrid"></div>
+      <div class="sheet-footer">
+        <span>2027 Calm Focus Free Tool &bull; Exact-Sum Verified</span>
+        <span>More 2027 Printables &amp; ADHD Planners: wuyue3.gumroad.com</span>
+      </div>
+    </div>
+
+    <div class="upsell">
+      <div class="up-card">
+        <div>
+          <div class="up-tag">PAY WHAT YOU WANT ($0+)</div>
+          <h3>Full 10-Page 2027 Savings &amp; Holiday Printable Bundle</h3>
+          <p>Includes $2,027 + $227 trackers, 52-Week Log, 2027 Vision Board Bingo (filled + DIY), Holiday Budget &amp; 12 cut-out Gift Coupons.</p>
+        </div>
+        <a class="up-link terra" target="_blank" rel="noopener" href="https://wuyue3.gumroad.com/l/2027-savings-holiday-bundle?utm_source=web_tool&utm_medium=free_generator&utm_campaign=save_2027_viral">Download 10-Page Bundle ($0+) &rarr;</a>
+      </div>
+      <div class="up-card">
+        <div>
+          <div class="up-tag">LAUNCH SPECIAL ($9)</div>
+          <h3>2027 Minimalist &amp; ADHD Hyperlinked Digital Planner</h3>
+          <p>22 hyperlinked landscape pages for iPad GoodNotes, Notability &amp; printing. Built-in Low Energy Day Reset Pad &amp; Dopamine Menu.</p>
+        </div>
+        <a class="up-link" target="_blank" rel="noopener" href="https://wuyue3.gumroad.com/l/2027-calm-planner?utm_source=web_tool&utm_medium=free_generator&utm_campaign=save_2027_viral">Get 2027 iPad Planner ($9) &rarr;</a>
+      </div>
+      <div class="up-card">
+        <div>
+          <div class="up-tag">NOTION + AI WORKFLOW ($19)</div>
+          <h3>2027 Calm Notion Life OS (4-DB System)</h3>
+          <p>4 relational Notion CSV databases + AI Weekly Review Playbook PDF. Zero clutter, built for ADHD &amp; solo creators.</p>
+        </div>
+        <a class="up-link" target="_blank" rel="noopener" href="https://wuyue3.gumroad.com/l/2027-calm-notion-os?utm_source=web_tool&utm_medium=free_generator&utm_campaign=save_2027_viral">Explore 2027 Notion OS ($19) &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentAmounts = [];
+    let currentCurrency = "$";
+
+    function buildExactAmounts(goal, count) {
+      goal = Math.max(count, Math.round(Number(goal) || 2027));
+      const base = Math.max(1, Math.floor(goal / count));
+      const step = base >= 50 ? 10 : (base >= 15 ? 5 : 1);
+      const low = Math.max(1, Math.floor((base * 0.65) / step) * step);
+      const high = Math.max(low + step, Math.ceil((base * 1.35) / step) * step);
+
+      const arr = [];
+      for (let i = 0; i < count - 1; i++) {
+        const span = Math.max(1, Math.floor((high - low) / step) + 1);
+        arr.push(low + Math.floor(Math.random() * span) * step);
+      }
+
+      let sum = arr.reduce((a, b) => a + b, 0);
+      let diff = goal - sum;
+
+      // Distribute excess or deficit cleanly so the final tile stays realistic and exact
+      let guard = 0;
+      while ((diff <= 0 || diff > high * 1.4) && guard < 4000) {
+        const idx = guard % arr.length;
+        if (diff <= 0 && arr[idx] > 1) {
+          const dec = Math.min(arr[idx] - 1, Math.max(1, Math.floor((-diff + base) / arr.length) || 1));
+          arr[idx] -= dec;
+          diff += dec;
+        } else if (diff > high * 1.4) {
+          const inc = Math.max(1, Math.floor((diff - base) / arr.length) || 1);
+          arr[idx] += inc;
+          diff -= inc;
+        }
+        guard++;
+      }
+      arr.push(diff);
+      return arr;
+    }
+
+    function updateSavedCounter() {
+      const doneTiles = document.querySelectorAll(".tile.done");
+      let total = 0;
+      doneTiles.forEach(el => { total += Number(el.dataset.val || 0); });
+      document.getElementById("savedSoFar").textContent = currentCurrency + total.toLocaleString();
+    }
+
+    function generateGrid() {
+      const goal = Number(document.getElementById("goalInput").value) || 2027;
+      const count = Number(document.getElementById("boxesSelect").value) || 50;
+      currentCurrency = document.getElementById("currencySelect").value || "$";
+      const purpose = document.getElementById("titleInput").value.trim() || "2027 Savings Goal";
+
+      currentAmounts = buildExactAmounts(goal, count);
+      const exactTotal = currentAmounts.reduce((a, b) => a + b, 0);
+
+      document.getElementById("sheetTitle").textContent =
+        `Save ${currentCurrency}${exactTotal.toLocaleString()} — ${purpose}`;
+      document.getElementById("sheetSub").textContent =
+        `${count} flexible boxes totaling EXACTLY ${currentCurrency}${exactTotal.toLocaleString()}. Click boxes to track or press Print / Save as PDF.`;
+
+      const grid = document.getElementById("tileGrid");
+      grid.innerHTML = "";
+      currentAmounts.forEach((val, idx) => {
+        const div = document.createElement("div");
+        div.className = "tile" + (idx === currentAmounts.length - 1 ? " finale" : "");
+        div.dataset.val = val;
+        div.textContent = currentCurrency + val.toLocaleString();
+        div.onclick = () => {
+          div.classList.toggle("done");
+          updateSavedCounter();
+        };
+        grid.appendChild(div);
+      });
+      updateSavedCounter();
+    }
+
+    function applyPreset(goal, boxes, title) {
+      document.getElementById("goalInput").value = goal;
+      document.getElementById("boxesSelect").value = String(boxes);
+      document.getElementById("titleInput").value = title;
+      generateGrid();
+    }
+
+    generateGrid();
+  </script>
+</body>
+</html>
